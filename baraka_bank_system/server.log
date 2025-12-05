@@ -1,0 +1,664 @@
+[Thu Jun 26 00:38:01 2025] PHP 8.1.2-1ubuntu2.21 Development Server (http://0.0.0.0:8080) started
+[Thu Jun 26 00:38:02 2025] 127.0.0.1:43162 Accepted
+[Thu Jun 26 00:38:02 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:02 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:02 2025] 127.0.0.1:43162 [200]: POST /
+[Thu Jun 26 00:38:02 2025] 127.0.0.1:43162 Closing
+[Thu Jun 26 00:38:04 2025] 127.0.0.1:43164 Accepted
+[Thu Jun 26 00:38:04 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:04 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:04 2025] 127.0.0.1:43164 [200]: POST /
+[Thu Jun 26 00:38:04 2025] 127.0.0.1:43164 Closing
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43168 Accepted
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43180 Accepted
+[Thu Jun 26 00:38:08 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:08 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43168 [200]: GET /
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43168 Closing
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43180 [200]: GET /css/style.css
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43180 Closing
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43188 Accepted
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43188 [200]: GET /images/baraka_logo.png
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43188 Closing
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43204 Accepted
+[Thu Jun 26 00:38:08 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:08 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43204 [200]: POST /
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43204 Closing
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43214 Accepted
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43214 [200]: GET /images/baraka_logo.png
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43214 Closing
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43224 Accepted
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43224 [200]: GET /css/style.css
+[Thu Jun 26 00:38:08 2025] 127.0.0.1:43224 Closing
+[Thu Jun 26 00:38:10 2025] 127.0.0.1:43240 Accepted
+[Thu Jun 26 00:38:10 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:10 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:10 2025] 127.0.0.1:43240 [200]: POST /
+[Thu Jun 26 00:38:10 2025] 127.0.0.1:43240 Closing
+[Thu Jun 26 00:38:12 2025] 127.0.0.1:46140 Accepted
+[Thu Jun 26 00:38:12 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:12 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:12 2025] 127.0.0.1:46140 [200]: POST /
+[Thu Jun 26 00:38:12 2025] 127.0.0.1:46140 Closing
+[Thu Jun 26 00:38:14 2025] 127.0.0.1:46154 Accepted
+[Thu Jun 26 00:38:14 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:14 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:14 2025] 127.0.0.1:46154 [200]: POST /
+[Thu Jun 26 00:38:14 2025] 127.0.0.1:46154 Closing
+[Thu Jun 26 00:38:18 2025] 127.0.0.1:46170 Accepted
+[Thu Jun 26 00:38:18 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:18 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:18 2025] 127.0.0.1:46170 [200]: POST /
+[Thu Jun 26 00:38:18 2025] 127.0.0.1:46170 Closing
+[Thu Jun 26 00:38:20 2025] 127.0.0.1:46182 Accepted
+[Thu Jun 26 00:38:20 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:20 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:20 2025] 127.0.0.1:46182 [200]: POST /
+[Thu Jun 26 00:38:20 2025] 127.0.0.1:46182 Closing
+[Thu Jun 26 00:38:24 2025] 127.0.0.1:58282 Accepted
+[Thu Jun 26 00:38:24 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:24 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:24 2025] 127.0.0.1:58282 [200]: POST /
+[Thu Jun 26 00:38:24 2025] 127.0.0.1:58282 Closing
+[Thu Jun 26 00:38:30 2025] 127.0.0.1:58284 Accepted
+[Thu Jun 26 00:38:30 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:30 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:30 2025] 127.0.0.1:58284 [200]: POST /
+[Thu Jun 26 00:38:30 2025] 127.0.0.1:58284 Closing
+[Thu Jun 26 00:38:32 2025] 127.0.0.1:41440 Accepted
+[Thu Jun 26 00:38:32 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:32 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:32 2025] 127.0.0.1:41440 [200]: POST /
+[Thu Jun 26 00:38:32 2025] 127.0.0.1:41440 Closing
+[Thu Jun 26 00:38:34 2025] 127.0.0.1:41448 Accepted
+[Thu Jun 26 00:38:34 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:34 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:34 2025] 127.0.0.1:41448 [200]: POST /
+[Thu Jun 26 00:38:34 2025] 127.0.0.1:41448 Closing
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50428 Accepted
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50442 Accepted
+[Thu Jun 26 00:38:41 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:41 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:41 2025] PHP Warning:  Trying to access array offset on value of type bool in /home/ubuntu/baraka_bank_system/accounts.php on line 72
+[Thu Jun 26 00:38:41 2025] PHP Warning:  Trying to access array offset on value of type bool in /home/ubuntu/baraka_bank_system/accounts.php on line 76
+[Thu Jun 26 00:38:41 2025] PHP Warning:  Trying to access array offset on value of type bool in /home/ubuntu/baraka_bank_system/accounts.php on line 80
+[Thu Jun 26 00:38:41 2025] PHP Warning:  Trying to access array offset on value of type bool in /home/ubuntu/baraka_bank_system/accounts.php on line 84
+[Thu Jun 26 00:38:41 2025] PHP Warning:  Trying to access array offset on value of type bool in /home/ubuntu/baraka_bank_system/accounts.php on line 134
+[Thu Jun 26 00:38:41 2025] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ubuntu/baraka_bank_system/accounts.php on line 134
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50428 [200]: GET /accounts.php
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50428 Closing
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50442 [200]: GET /css/style.css
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50442 Closing
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50458 Accepted
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50458 [200]: GET /images/baraka_logo.png
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50458 Closing
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50464 Accepted
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50464 [200]: GET /css/style.css
+[Thu Jun 26 00:38:41 2025] 127.0.0.1:50464 Closing
+[Thu Jun 26 00:38:42 2025] 127.0.0.1:50466 Accepted
+[Thu Jun 26 00:38:42 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:42 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:42 2025] 127.0.0.1:50466 [200]: POST /
+[Thu Jun 26 00:38:42 2025] 127.0.0.1:50466 Closing
+[Thu Jun 26 00:38:44 2025] 127.0.0.1:50472 Accepted
+[Thu Jun 26 00:38:44 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:44 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:44 2025] 127.0.0.1:50472 [200]: POST /
+[Thu Jun 26 00:38:44 2025] 127.0.0.1:50472 Closing
+[Thu Jun 26 00:38:46 2025] 127.0.0.1:50480 Accepted
+[Thu Jun 26 00:38:46 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:46 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:46 2025] 127.0.0.1:50480 [200]: POST /
+[Thu Jun 26 00:38:46 2025] 127.0.0.1:50480 Closing
+[Thu Jun 26 00:38:52 2025] 127.0.0.1:58470 Accepted
+[Thu Jun 26 00:38:52 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:52 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:52 2025] 127.0.0.1:58470 [200]: POST /
+[Thu Jun 26 00:38:52 2025] 127.0.0.1:58470 Closing
+[Thu Jun 26 00:38:54 2025] 127.0.0.1:58480 Accepted
+[Thu Jun 26 00:38:54 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:38:54 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:38:54 2025] 127.0.0.1:58480 [200]: POST /
+[Thu Jun 26 00:38:54 2025] 127.0.0.1:58480 Closing
+[Thu Jun 26 00:39:02 2025] 127.0.0.1:49186 Accepted
+[Thu Jun 26 00:39:02 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:39:02 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:39:02 2025] 127.0.0.1:49186 [200]: POST /
+[Thu Jun 26 00:39:02 2025] 127.0.0.1:49186 Closing
+[Thu Jun 26 00:39:04 2025] 127.0.0.1:49200 Accepted
+[Thu Jun 26 00:39:04 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:39:04 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:39:04 2025] 127.0.0.1:49200 [200]: POST /
+[Thu Jun 26 00:39:04 2025] 127.0.0.1:49200 Closing
+[Thu Jun 26 00:39:10 2025] 127.0.0.1:49204 Accepted
+[Thu Jun 26 00:39:10 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:39:10 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:39:10 2025] 127.0.0.1:49204 [200]: POST /
+[Thu Jun 26 00:39:10 2025] 127.0.0.1:49204 Closing
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36298 Accepted
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36306 Accepted
+[Thu Jun 26 00:39:11 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:39:11 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:39:11 2025] PHP Warning:  Trying to access array offset on value of type bool in /home/ubuntu/baraka_bank_system/accounts.php on line 72
+[Thu Jun 26 00:39:11 2025] PHP Warning:  Trying to access array offset on value of type bool in /home/ubuntu/baraka_bank_system/accounts.php on line 76
+[Thu Jun 26 00:39:11 2025] PHP Warning:  Trying to access array offset on value of type bool in /home/ubuntu/baraka_bank_system/accounts.php on line 80
+[Thu Jun 26 00:39:11 2025] PHP Warning:  Trying to access array offset on value of type bool in /home/ubuntu/baraka_bank_system/accounts.php on line 84
+[Thu Jun 26 00:39:11 2025] PHP Warning:  Trying to access array offset on value of type bool in /home/ubuntu/baraka_bank_system/accounts.php on line 134
+[Thu Jun 26 00:39:11 2025] PHP Warning:  foreach() argument must be of type array|object, null given in /home/ubuntu/baraka_bank_system/accounts.php on line 134
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36298 [200]: GET /accounts.php
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36298 Closing
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36306 [200]: GET /css/style.css
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36306 Closing
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36316 Accepted
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36316 [200]: GET /images/baraka_logo.png
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36316 Closing
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36328 Accepted
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36328 [200]: GET /images/baraka_logo.png
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36328 Closing
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36332 Accepted
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36332 [200]: GET /css/style.css
+[Thu Jun 26 00:39:11 2025] 127.0.0.1:36332 Closing
+[Thu Jun 26 00:39:14 2025] 127.0.0.1:36344 Accepted
+[Thu Jun 26 00:39:14 2025] Database connection error: Access denied for user 'root'@'localhost'
+[Thu Jun 26 00:39:14 2025] PHP Warning:  foreach() argument must be of type array|object, bool given in /home/ubuntu/baraka_bank_system/index.php on line 202
+[Thu Jun 26 00:39:14 2025] 127.0.0.1:36344 [200]: POST /
+[Thu Jun 26 00:39:14 2025] 127.0.0.1:36344 Closing
+[Thu Jun 26 00:39:18 2025] 127.0.0.1:36352 Accepted
+[Thu Jun 26 00:39:18 2025] 127.0.0.1:36352 [200]: POST /
+[Thu Jun 26 00:39:18 2025] 127.0.0.1:36352 Closing
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47930 Accepted
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47946 Accepted
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47930 [200]: GET /accounts.php
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47930 Closing
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47946 [200]: GET /css/style.css
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47946 Closing
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47962 Accepted
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47962 [200]: GET /images/baraka_logo.png
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47962 Closing
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47964 Accepted
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47964 [200]: GET /css/style.css
+[Thu Jun 26 00:39:23 2025] 127.0.0.1:47964 Closing
+[Thu Jun 26 00:39:24 2025] 127.0.0.1:47968 Accepted
+[Thu Jun 26 00:39:24 2025] 127.0.0.1:47968 [200]: POST /
+[Thu Jun 26 00:39:24 2025] 127.0.0.1:47968 Closing
+[Thu Jun 26 00:39:26 2025] 127.0.0.1:47982 Accepted
+[Thu Jun 26 00:39:26 2025] 127.0.0.1:47982 [200]: POST /
+[Thu Jun 26 00:39:26 2025] 127.0.0.1:47982 Closing
+[Thu Jun 26 00:39:34 2025] 127.0.0.1:55268 Accepted
+[Thu Jun 26 00:39:34 2025] 127.0.0.1:55268 [200]: POST /
+[Thu Jun 26 00:39:34 2025] 127.0.0.1:55268 Closing
+[Thu Jun 26 00:39:36 2025] 127.0.0.1:55272 Accepted
+[Thu Jun 26 00:39:36 2025] 127.0.0.1:55272 [200]: POST /
+[Thu Jun 26 00:39:36 2025] 127.0.0.1:55272 Closing
+[Thu Jun 26 00:39:38 2025] 127.0.0.1:55282 Accepted
+[Thu Jun 26 00:39:38 2025] 127.0.0.1:55282 [200]: POST /
+[Thu Jun 26 00:39:38 2025] 127.0.0.1:55282 Closing
+[Thu Jun 26 00:39:44 2025] 127.0.0.1:50996 Accepted
+[Thu Jun 26 00:39:44 2025] 127.0.0.1:50996 [200]: POST /
+[Thu Jun 26 00:39:44 2025] 127.0.0.1:50996 Closing
+[Thu Jun 26 00:39:48 2025] 127.0.0.1:51004 Accepted
+[Thu Jun 26 00:39:48 2025] 127.0.0.1:51004 [200]: POST /
+[Thu Jun 26 00:39:48 2025] 127.0.0.1:51004 Closing
+[Thu Jun 26 00:39:50 2025] 127.0.0.1:51008 Accepted
+[Thu Jun 26 00:39:50 2025] 127.0.0.1:51008 [200]: POST /
+[Thu Jun 26 00:39:50 2025] 127.0.0.1:51008 Closing
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50218 Accepted
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50232 Accepted
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50218 [200]: GET /accounts.php
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50218 Closing
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50236 Accepted
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50232 [200]: GET /css/style.css
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50232 Closing
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50236 [200]: GET /images/baraka_logo.png
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50236 Closing
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50242 Accepted
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50242 [200]: GET /images/baraka_logo.png
+[Thu Jun 26 00:39:53 2025] 127.0.0.1:50242 Closing
+[Thu Jun 26 00:39:54 2025] 127.0.0.1:50248 Accepted
+[Thu Jun 26 00:39:54 2025] 127.0.0.1:50248 [200]: GET /css/style.css
+[Thu Jun 26 00:39:54 2025] 127.0.0.1:50248 Closing
+[Thu Jun 26 00:39:54 2025] 127.0.0.1:50258 Accepted
+[Thu Jun 26 00:39:54 2025] 127.0.0.1:50258 [200]: POST /
+[Thu Jun 26 00:39:54 2025] 127.0.0.1:50258 Closing
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50260 Accepted
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50260 [200]: GET /
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50260 Closing
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50262 Accepted
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50262 [200]: GET /css/style.css
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50262 Closing
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50274 Accepted
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50274 [200]: GET /images/baraka_logo.png
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50274 Closing
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50288 Accepted
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50288 [200]: GET /css/style.css
+[Thu Jun 26 00:40:00 2025] 127.0.0.1:50288 Closing
+[Thu Jun 26 00:40:02 2025] 127.0.0.1:35362 Accepted
+[Thu Jun 26 00:40:02 2025] 127.0.0.1:35362 [200]: POST /
+[Thu Jun 26 00:40:02 2025] 127.0.0.1:35362 Closing
+[Thu Jun 26 00:40:04 2025] 127.0.0.1:35374 Accepted
+[Thu Jun 26 00:40:04 2025] 127.0.0.1:35374 [200]: POST /
+[Thu Jun 26 00:40:04 2025] 127.0.0.1:35374 Closing
+[Thu Jun 26 00:40:12 2025] 127.0.0.1:44574 Accepted
+[Thu Jun 26 00:40:12 2025] 127.0.0.1:44574 [200]: POST /
+[Thu Jun 26 00:40:12 2025] 127.0.0.1:44574 Closing
+[Thu Jun 26 00:40:14 2025] 127.0.0.1:44584 Accepted
+[Thu Jun 26 00:40:14 2025] 127.0.0.1:44584 [200]: POST /
+[Thu Jun 26 00:40:14 2025] 127.0.0.1:44584 Closing
+[Thu Jun 26 00:40:24 2025] 127.0.0.1:47258 Accepted
+[Thu Jun 26 00:40:24 2025] 127.0.0.1:47258 [200]: POST /
+[Thu Jun 26 00:40:24 2025] 127.0.0.1:47258 Closing
+[Thu Jun 26 00:40:26 2025] 127.0.0.1:47274 Accepted
+[Thu Jun 26 00:40:26 2025] 127.0.0.1:47274 [200]: POST /
+[Thu Jun 26 00:40:26 2025] 127.0.0.1:47274 Closing
+[Thu Jun 26 00:40:34 2025] 127.0.0.1:35364 Accepted
+[Thu Jun 26 00:40:34 2025] 127.0.0.1:35364 [200]: POST /
+[Thu Jun 26 00:40:34 2025] 127.0.0.1:35364 Closing
+[Thu Jun 26 00:40:38 2025] 127.0.0.1:35370 Accepted
+[Thu Jun 26 00:40:38 2025] 127.0.0.1:35370 [200]: POST /
+[Thu Jun 26 00:40:38 2025] 127.0.0.1:35370 Closing
+[Thu Jun 26 00:40:44 2025] 127.0.0.1:46136 Accepted
+[Thu Jun 26 00:40:44 2025] 127.0.0.1:46136 [200]: POST /
+[Thu Jun 26 00:40:44 2025] 127.0.0.1:46136 Closing
+[Thu Jun 26 00:40:54 2025] 127.0.0.1:47524 Accepted
+[Thu Jun 26 00:40:54 2025] 127.0.0.1:47524 [200]: POST /
+[Thu Jun 26 00:40:54 2025] 127.0.0.1:47524 Closing
+[Thu Jun 26 00:41:04 2025] 127.0.0.1:52848 Accepted
+[Thu Jun 26 00:41:04 2025] 127.0.0.1:52848 [200]: POST /
+[Thu Jun 26 00:41:04 2025] 127.0.0.1:52848 Closing
+[Thu Jun 26 00:41:14 2025] 127.0.0.1:48542 Accepted
+[Thu Jun 26 00:41:14 2025] 127.0.0.1:48542 [200]: POST /
+[Thu Jun 26 00:41:14 2025] 127.0.0.1:48542 Closing
+[Thu Jun 26 00:41:24 2025] 127.0.0.1:51370 Accepted
+[Thu Jun 26 00:41:24 2025] 127.0.0.1:51370 [200]: POST /
+[Thu Jun 26 00:41:24 2025] 127.0.0.1:51370 Closing
+[Thu Jun 26 00:41:26 2025] 127.0.0.1:51374 Accepted
+[Thu Jun 26 00:41:26 2025] 127.0.0.1:51374 [200]: POST /
+[Thu Jun 26 00:41:26 2025] 127.0.0.1:51374 Closing
+[Thu Jun 26 00:41:34 2025] 127.0.0.1:45390 Accepted
+[Thu Jun 26 00:41:34 2025] 127.0.0.1:45390 [200]: POST /
+[Thu Jun 26 00:41:34 2025] 127.0.0.1:45390 Closing
+[Thu Jun 26 00:41:44 2025] 127.0.0.1:39966 Accepted
+[Thu Jun 26 00:41:44 2025] 127.0.0.1:39966 [200]: POST /
+[Thu Jun 26 00:41:44 2025] 127.0.0.1:39966 Closing
+[Thu Jun 26 00:41:54 2025] 127.0.0.1:47364 Accepted
+[Thu Jun 26 00:41:54 2025] 127.0.0.1:47364 [200]: POST /
+[Thu Jun 26 00:41:54 2025] 127.0.0.1:47364 Closing
+[Thu Jun 26 00:42:04 2025] 127.0.0.1:40456 Accepted
+[Thu Jun 26 00:42:04 2025] 127.0.0.1:40456 [200]: POST /
+[Thu Jun 26 00:42:04 2025] 127.0.0.1:40456 Closing
+[Thu Jun 26 00:42:14 2025] 127.0.0.1:53018 Accepted
+[Thu Jun 26 00:42:14 2025] 127.0.0.1:53018 [200]: POST /
+[Thu Jun 26 00:42:14 2025] 127.0.0.1:53018 Closing
+[Thu Jun 26 00:42:24 2025] 127.0.0.1:45174 Accepted
+[Thu Jun 26 00:42:24 2025] 127.0.0.1:45174 [200]: POST /
+[Thu Jun 26 00:42:24 2025] 127.0.0.1:45174 Closing
+[Thu Jun 26 00:42:34 2025] 127.0.0.1:34824 Accepted
+[Thu Jun 26 00:42:34 2025] 127.0.0.1:34824 [200]: POST /
+[Thu Jun 26 00:42:34 2025] 127.0.0.1:34824 Closing
+[Thu Jun 26 00:42:44 2025] 127.0.0.1:35478 Accepted
+[Thu Jun 26 00:42:44 2025] 127.0.0.1:35478 [200]: POST /
+[Thu Jun 26 00:42:44 2025] 127.0.0.1:35478 Closing
+[Thu Jun 26 00:42:54 2025] 127.0.0.1:60302 Accepted
+[Thu Jun 26 00:42:54 2025] 127.0.0.1:60302 [200]: POST /
+[Thu Jun 26 00:42:54 2025] 127.0.0.1:60302 Closing
+[Thu Jun 26 00:43:04 2025] 127.0.0.1:42928 Accepted
+[Thu Jun 26 00:43:04 2025] 127.0.0.1:42928 [200]: POST /
+[Thu Jun 26 00:43:04 2025] 127.0.0.1:42928 Closing
+[Thu Jun 26 00:43:14 2025] 127.0.0.1:40190 Accepted
+[Thu Jun 26 00:43:14 2025] 127.0.0.1:40190 [200]: POST /
+[Thu Jun 26 00:43:14 2025] 127.0.0.1:40190 Closing
+[Thu Jun 26 00:43:24 2025] 127.0.0.1:41484 Accepted
+[Thu Jun 26 00:43:24 2025] 127.0.0.1:41484 [200]: POST /
+[Thu Jun 26 00:43:24 2025] 127.0.0.1:41484 Closing
+[Thu Jun 26 00:43:34 2025] 127.0.0.1:56036 Accepted
+[Thu Jun 26 00:43:34 2025] 127.0.0.1:56036 [200]: POST /
+[Thu Jun 26 00:43:34 2025] 127.0.0.1:56036 Closing
+[Thu Jun 26 00:43:44 2025] 127.0.0.1:45404 Accepted
+[Thu Jun 26 00:43:44 2025] 127.0.0.1:45404 [200]: POST /
+[Thu Jun 26 00:43:44 2025] 127.0.0.1:45404 Closing
+[Thu Jun 26 00:43:54 2025] 127.0.0.1:35892 Accepted
+[Thu Jun 26 00:43:54 2025] 127.0.0.1:35892 [200]: POST /
+[Thu Jun 26 00:43:54 2025] 127.0.0.1:35892 Closing
+[Thu Jun 26 00:44:04 2025] 127.0.0.1:56990 Accepted
+[Thu Jun 26 00:44:04 2025] 127.0.0.1:56990 [200]: POST /
+[Thu Jun 26 00:44:04 2025] 127.0.0.1:56990 Closing
+[Thu Jun 26 00:44:14 2025] 127.0.0.1:44900 Accepted
+[Thu Jun 26 00:44:14 2025] 127.0.0.1:44900 [200]: POST /
+[Thu Jun 26 00:44:14 2025] 127.0.0.1:44900 Closing
+[Thu Jun 26 00:44:16 2025] 127.0.0.1:44902 Accepted
+[Thu Jun 26 00:44:16 2025] 127.0.0.1:44902 [200]: POST /
+[Thu Jun 26 00:44:16 2025] 127.0.0.1:44902 Closing
+[Thu Jun 26 00:44:26 2025] 127.0.0.1:38650 Accepted
+[Thu Jun 26 00:44:26 2025] 127.0.0.1:38650 [200]: POST /
+[Thu Jun 26 00:44:26 2025] 127.0.0.1:38650 Closing
+[Thu Jun 26 00:44:36 2025] 127.0.0.1:47162 Accepted
+[Thu Jun 26 00:44:36 2025] 127.0.0.1:47162 [200]: POST /
+[Thu Jun 26 00:44:36 2025] 127.0.0.1:47162 Closing
+[Thu Jun 26 00:44:46 2025] 127.0.0.1:55100 Accepted
+[Thu Jun 26 00:44:46 2025] 127.0.0.1:55100 [200]: POST /
+[Thu Jun 26 00:44:46 2025] 127.0.0.1:55100 Closing
+[Thu Jun 26 00:44:56 2025] 127.0.0.1:57178 Accepted
+[Thu Jun 26 00:44:56 2025] 127.0.0.1:57178 [200]: POST /
+[Thu Jun 26 00:44:56 2025] 127.0.0.1:57178 Closing
+[Thu Jun 26 00:45:06 2025] 127.0.0.1:51494 Accepted
+[Thu Jun 26 00:45:06 2025] 127.0.0.1:51494 [200]: POST /
+[Thu Jun 26 00:45:06 2025] 127.0.0.1:51494 Closing
+[Thu Jun 26 00:45:16 2025] 127.0.0.1:49036 Accepted
+[Thu Jun 26 00:45:16 2025] 127.0.0.1:49036 [200]: POST /
+[Thu Jun 26 00:45:16 2025] 127.0.0.1:49036 Closing
+[Thu Jun 26 00:45:26 2025] 127.0.0.1:44248 Accepted
+[Thu Jun 26 00:45:26 2025] 127.0.0.1:44248 [200]: POST /
+[Thu Jun 26 00:45:26 2025] 127.0.0.1:44248 Closing
+[Thu Jun 26 00:45:36 2025] 127.0.0.1:45722 Accepted
+[Thu Jun 26 00:45:36 2025] 127.0.0.1:45722 [200]: POST /
+[Thu Jun 26 00:45:36 2025] 127.0.0.1:45722 Closing
+[Thu Jun 26 00:45:46 2025] 127.0.0.1:57810 Accepted
+[Thu Jun 26 00:45:46 2025] 127.0.0.1:57810 [200]: POST /
+[Thu Jun 26 00:45:46 2025] 127.0.0.1:57810 Closing
+[Thu Jun 26 00:45:56 2025] 127.0.0.1:34940 Accepted
+[Thu Jun 26 00:45:56 2025] 127.0.0.1:34940 [200]: POST /
+[Thu Jun 26 00:45:56 2025] 127.0.0.1:34940 Closing
+[Thu Jun 26 00:46:06 2025] 127.0.0.1:43572 Accepted
+[Thu Jun 26 00:46:06 2025] 127.0.0.1:43572 [200]: POST /
+[Thu Jun 26 00:46:06 2025] 127.0.0.1:43572 Closing
+[Thu Jun 26 00:46:16 2025] 127.0.0.1:45616 Accepted
+[Thu Jun 26 00:46:16 2025] 127.0.0.1:45616 [200]: POST /
+[Thu Jun 26 00:46:16 2025] 127.0.0.1:45616 Closing
+[Thu Jun 26 00:46:26 2025] 127.0.0.1:43610 Accepted
+[Thu Jun 26 00:46:26 2025] 127.0.0.1:43610 [200]: POST /
+[Thu Jun 26 00:46:26 2025] 127.0.0.1:43610 Closing
+[Thu Jun 26 00:46:36 2025] 127.0.0.1:43414 Accepted
+[Thu Jun 26 00:46:36 2025] 127.0.0.1:43414 [200]: POST /
+[Thu Jun 26 00:46:36 2025] 127.0.0.1:43414 Closing
+[Thu Jun 26 00:46:46 2025] 127.0.0.1:45022 Accepted
+[Thu Jun 26 00:46:46 2025] 127.0.0.1:45022 [200]: POST /
+[Thu Jun 26 00:46:46 2025] 127.0.0.1:45022 Closing
+[Thu Jun 26 00:46:56 2025] 127.0.0.1:41212 Accepted
+[Thu Jun 26 00:46:56 2025] 127.0.0.1:41212 [200]: POST /
+[Thu Jun 26 00:46:56 2025] 127.0.0.1:41212 Closing
+[Thu Jun 26 00:47:06 2025] 127.0.0.1:50926 Accepted
+[Thu Jun 26 00:47:06 2025] 127.0.0.1:50926 [200]: POST /
+[Thu Jun 26 00:47:06 2025] 127.0.0.1:50926 Closing
+[Thu Jun 26 00:47:16 2025] 127.0.0.1:56324 Accepted
+[Thu Jun 26 00:47:16 2025] 127.0.0.1:56324 [200]: POST /
+[Thu Jun 26 00:47:16 2025] 127.0.0.1:56324 Closing
+[Thu Jun 26 00:47:26 2025] 127.0.0.1:49754 Accepted
+[Thu Jun 26 00:47:26 2025] 127.0.0.1:49754 [200]: POST /
+[Thu Jun 26 00:47:26 2025] 127.0.0.1:49754 Closing
+[Thu Jun 26 00:47:36 2025] 127.0.0.1:39262 Accepted
+[Thu Jun 26 00:47:36 2025] 127.0.0.1:39262 [200]: POST /
+[Thu Jun 26 00:47:36 2025] 127.0.0.1:39262 Closing
+[Thu Jun 26 00:47:46 2025] 127.0.0.1:40264 Accepted
+[Thu Jun 26 00:47:46 2025] 127.0.0.1:40264 [200]: POST /
+[Thu Jun 26 00:47:46 2025] 127.0.0.1:40264 Closing
+[Thu Jun 26 00:47:56 2025] 127.0.0.1:52160 Accepted
+[Thu Jun 26 00:47:56 2025] 127.0.0.1:52160 [200]: POST /
+[Thu Jun 26 00:47:56 2025] 127.0.0.1:52160 Closing
+[Thu Jun 26 00:48:06 2025] 127.0.0.1:53776 Accepted
+[Thu Jun 26 00:48:06 2025] 127.0.0.1:53776 [200]: POST /
+[Thu Jun 26 00:48:06 2025] 127.0.0.1:53776 Closing
+[Thu Jun 26 00:48:16 2025] 127.0.0.1:56108 Accepted
+[Thu Jun 26 00:48:16 2025] 127.0.0.1:56108 [200]: POST /
+[Thu Jun 26 00:48:16 2025] 127.0.0.1:56108 Closing
+[Thu Jun 26 00:48:26 2025] 127.0.0.1:38312 Accepted
+[Thu Jun 26 00:48:26 2025] 127.0.0.1:38312 [200]: POST /
+[Thu Jun 26 00:48:26 2025] 127.0.0.1:38312 Closing
+[Thu Jun 26 00:48:36 2025] 127.0.0.1:52564 Accepted
+[Thu Jun 26 00:48:36 2025] 127.0.0.1:52564 [200]: POST /
+[Thu Jun 26 00:48:36 2025] 127.0.0.1:52564 Closing
+[Thu Jun 26 00:48:46 2025] 127.0.0.1:57876 Accepted
+[Thu Jun 26 00:48:46 2025] 127.0.0.1:57876 [200]: POST /
+[Thu Jun 26 00:48:46 2025] 127.0.0.1:57876 Closing
+[Thu Jun 26 00:48:56 2025] 127.0.0.1:50470 Accepted
+[Thu Jun 26 00:48:56 2025] 127.0.0.1:50470 [200]: POST /
+[Thu Jun 26 00:48:56 2025] 127.0.0.1:50470 Closing
+[Thu Jun 26 00:49:06 2025] 127.0.0.1:41452 Accepted
+[Thu Jun 26 00:49:06 2025] 127.0.0.1:41452 [200]: POST /
+[Thu Jun 26 00:49:06 2025] 127.0.0.1:41452 Closing
+[Thu Jun 26 00:49:16 2025] 127.0.0.1:47296 Accepted
+[Thu Jun 26 00:49:16 2025] 127.0.0.1:47296 [200]: POST /
+[Thu Jun 26 00:49:16 2025] 127.0.0.1:47296 Closing
+[Thu Jun 26 00:49:26 2025] 127.0.0.1:45080 Accepted
+[Thu Jun 26 00:49:26 2025] 127.0.0.1:45080 [200]: POST /
+[Thu Jun 26 00:49:26 2025] 127.0.0.1:45080 Closing
+[Thu Jun 26 00:49:36 2025] 127.0.0.1:52152 Accepted
+[Thu Jun 26 00:49:36 2025] 127.0.0.1:52152 [200]: POST /
+[Thu Jun 26 00:49:36 2025] 127.0.0.1:52152 Closing
+[Thu Jun 26 00:49:46 2025] 127.0.0.1:57004 Accepted
+[Thu Jun 26 00:49:46 2025] 127.0.0.1:57004 [200]: POST /
+[Thu Jun 26 00:49:46 2025] 127.0.0.1:57004 Closing
+[Thu Jun 26 00:49:56 2025] 127.0.0.1:34094 Accepted
+[Thu Jun 26 00:49:56 2025] 127.0.0.1:34094 [200]: POST /
+[Thu Jun 26 00:49:56 2025] 127.0.0.1:34094 Closing
+[Thu Jun 26 00:50:06 2025] 127.0.0.1:35490 Accepted
+[Thu Jun 26 00:50:06 2025] 127.0.0.1:35490 [200]: POST /
+[Thu Jun 26 00:50:06 2025] 127.0.0.1:35490 Closing
+[Thu Jun 26 00:50:16 2025] 127.0.0.1:33536 Accepted
+[Thu Jun 26 00:50:16 2025] 127.0.0.1:33536 [200]: POST /
+[Thu Jun 26 00:50:16 2025] 127.0.0.1:33536 Closing
+[Thu Jun 26 00:50:26 2025] 127.0.0.1:56252 Accepted
+[Thu Jun 26 00:50:26 2025] 127.0.0.1:56252 [200]: POST /
+[Thu Jun 26 00:50:26 2025] 127.0.0.1:56252 Closing
+[Thu Jun 26 00:50:36 2025] 127.0.0.1:60710 Accepted
+[Thu Jun 26 00:50:36 2025] 127.0.0.1:60710 [200]: POST /
+[Thu Jun 26 00:50:36 2025] 127.0.0.1:60710 Closing
+[Thu Jun 26 00:50:46 2025] 127.0.0.1:46462 Accepted
+[Thu Jun 26 00:50:46 2025] 127.0.0.1:46462 [200]: POST /
+[Thu Jun 26 00:50:46 2025] 127.0.0.1:46462 Closing
+[Thu Jun 26 00:50:56 2025] 127.0.0.1:36418 Accepted
+[Thu Jun 26 00:50:56 2025] 127.0.0.1:36418 [200]: POST /
+[Thu Jun 26 00:50:56 2025] 127.0.0.1:36418 Closing
+[Thu Jun 26 00:51:06 2025] 127.0.0.1:43324 Accepted
+[Thu Jun 26 00:51:06 2025] 127.0.0.1:43324 [200]: POST /
+[Thu Jun 26 00:51:06 2025] 127.0.0.1:43324 Closing
+[Thu Jun 26 00:51:16 2025] 127.0.0.1:55068 Accepted
+[Thu Jun 26 00:51:16 2025] 127.0.0.1:55068 [200]: POST /
+[Thu Jun 26 00:51:16 2025] 127.0.0.1:55068 Closing
+[Thu Jun 26 00:51:26 2025] 127.0.0.1:43976 Accepted
+[Thu Jun 26 00:51:26 2025] 127.0.0.1:43976 [200]: POST /
+[Thu Jun 26 00:51:26 2025] 127.0.0.1:43976 Closing
+[Thu Jun 26 00:51:36 2025] 127.0.0.1:50562 Accepted
+[Thu Jun 26 00:51:36 2025] 127.0.0.1:50562 [200]: POST /
+[Thu Jun 26 00:51:36 2025] 127.0.0.1:50562 Closing
+[Thu Jun 26 00:51:46 2025] 127.0.0.1:48402 Accepted
+[Thu Jun 26 00:51:46 2025] 127.0.0.1:48402 [200]: POST /
+[Thu Jun 26 00:51:46 2025] 127.0.0.1:48402 Closing
+[Thu Jun 26 00:51:56 2025] 127.0.0.1:40386 Accepted
+[Thu Jun 26 00:51:56 2025] 127.0.0.1:40386 [200]: POST /
+[Thu Jun 26 00:51:56 2025] 127.0.0.1:40386 Closing
+[Thu Jun 26 00:52:06 2025] 127.0.0.1:51420 Accepted
+[Thu Jun 26 00:52:06 2025] 127.0.0.1:51420 [200]: POST /
+[Thu Jun 26 00:52:06 2025] 127.0.0.1:51420 Closing
+[Thu Jun 26 00:52:16 2025] 127.0.0.1:37720 Accepted
+[Thu Jun 26 00:52:16 2025] 127.0.0.1:37720 [200]: POST /
+[Thu Jun 26 00:52:16 2025] 127.0.0.1:37720 Closing
+[Thu Jun 26 00:52:26 2025] 127.0.0.1:59642 Accepted
+[Thu Jun 26 00:52:26 2025] 127.0.0.1:59642 [200]: POST /
+[Thu Jun 26 00:52:26 2025] 127.0.0.1:59642 Closing
+[Thu Jun 26 00:52:36 2025] 127.0.0.1:36492 Accepted
+[Thu Jun 26 00:52:36 2025] 127.0.0.1:36492 [200]: POST /
+[Thu Jun 26 00:52:36 2025] 127.0.0.1:36492 Closing
+[Thu Jun 26 00:52:48 2025] 127.0.0.1:41272 Accepted
+[Thu Jun 26 00:52:48 2025] 127.0.0.1:41272 [200]: POST /
+[Thu Jun 26 00:52:48 2025] 127.0.0.1:41272 Closing
+[Thu Jun 26 00:52:58 2025] 127.0.0.1:33612 Accepted
+[Thu Jun 26 00:52:58 2025] 127.0.0.1:33612 [200]: POST /
+[Thu Jun 26 00:52:58 2025] 127.0.0.1:33612 Closing
+[Thu Jun 26 00:53:08 2025] 127.0.0.1:58128 Accepted
+[Thu Jun 26 00:53:08 2025] 127.0.0.1:58128 [200]: POST /
+[Thu Jun 26 00:53:08 2025] 127.0.0.1:58128 Closing
+[Thu Jun 26 00:53:18 2025] 127.0.0.1:60306 Accepted
+[Thu Jun 26 00:53:18 2025] 127.0.0.1:60306 [200]: POST /
+[Thu Jun 26 00:53:18 2025] 127.0.0.1:60306 Closing
+[Thu Jun 26 00:53:28 2025] 127.0.0.1:56584 Accepted
+[Thu Jun 26 00:53:28 2025] 127.0.0.1:56584 [200]: POST /
+[Thu Jun 26 00:53:28 2025] 127.0.0.1:56584 Closing
+[Thu Jun 26 00:53:38 2025] 127.0.0.1:41708 Accepted
+[Thu Jun 26 00:53:38 2025] 127.0.0.1:41708 [200]: POST /
+[Thu Jun 26 00:53:38 2025] 127.0.0.1:41708 Closing
+[Thu Jun 26 00:53:48 2025] 127.0.0.1:54712 Accepted
+[Thu Jun 26 00:53:48 2025] 127.0.0.1:54712 [200]: POST /
+[Thu Jun 26 00:53:48 2025] 127.0.0.1:54712 Closing
+[Thu Jun 26 00:53:58 2025] 127.0.0.1:44110 Accepted
+[Thu Jun 26 00:53:58 2025] 127.0.0.1:44110 [200]: POST /
+[Thu Jun 26 00:53:58 2025] 127.0.0.1:44110 Closing
+[Thu Jun 26 00:54:08 2025] 127.0.0.1:46124 Accepted
+[Thu Jun 26 00:54:08 2025] 127.0.0.1:46124 [200]: POST /
+[Thu Jun 26 00:54:08 2025] 127.0.0.1:46124 Closing
+[Thu Jun 26 00:54:18 2025] 127.0.0.1:43942 Accepted
+[Thu Jun 26 00:54:18 2025] 127.0.0.1:43942 [200]: POST /
+[Thu Jun 26 00:54:18 2025] 127.0.0.1:43942 Closing
+[Thu Jun 26 00:54:28 2025] 127.0.0.1:35130 Accepted
+[Thu Jun 26 00:54:28 2025] 127.0.0.1:35130 [200]: POST /
+[Thu Jun 26 00:54:28 2025] 127.0.0.1:35130 Closing
+[Thu Jun 26 00:54:38 2025] 127.0.0.1:54006 Accepted
+[Thu Jun 26 00:54:38 2025] 127.0.0.1:54006 [200]: POST /
+[Thu Jun 26 00:54:38 2025] 127.0.0.1:54006 Closing
+[Thu Jun 26 00:54:48 2025] 127.0.0.1:42086 Accepted
+[Thu Jun 26 00:54:48 2025] 127.0.0.1:42086 [200]: POST /
+[Thu Jun 26 00:54:48 2025] 127.0.0.1:42086 Closing
+[Thu Jun 26 00:54:58 2025] 127.0.0.1:46614 Accepted
+[Thu Jun 26 00:54:58 2025] 127.0.0.1:46614 [200]: POST /
+[Thu Jun 26 00:54:58 2025] 127.0.0.1:46614 Closing
+[Thu Jun 26 00:55:08 2025] 127.0.0.1:58664 Accepted
+[Thu Jun 26 00:55:08 2025] 127.0.0.1:58664 [200]: POST /
+[Thu Jun 26 00:55:08 2025] 127.0.0.1:58664 Closing
+[Thu Jun 26 00:55:18 2025] 127.0.0.1:35114 Accepted
+[Thu Jun 26 00:55:18 2025] 127.0.0.1:35114 [200]: POST /
+[Thu Jun 26 00:55:18 2025] 127.0.0.1:35114 Closing
+[Thu Jun 26 00:55:28 2025] 127.0.0.1:58244 Accepted
+[Thu Jun 26 00:55:28 2025] 127.0.0.1:58244 [200]: POST /
+[Thu Jun 26 00:55:28 2025] 127.0.0.1:58244 Closing
+[Thu Jun 26 00:55:38 2025] 127.0.0.1:53152 Accepted
+[Thu Jun 26 00:55:38 2025] 127.0.0.1:53152 [200]: POST /
+[Thu Jun 26 00:55:38 2025] 127.0.0.1:53152 Closing
+[Thu Jun 26 00:55:48 2025] 127.0.0.1:60928 Accepted
+[Thu Jun 26 00:55:48 2025] 127.0.0.1:60928 [200]: POST /
+[Thu Jun 26 00:55:48 2025] 127.0.0.1:60928 Closing
+[Thu Jun 26 00:55:58 2025] 127.0.0.1:54506 Accepted
+[Thu Jun 26 00:55:58 2025] 127.0.0.1:54506 [200]: POST /
+[Thu Jun 26 00:55:58 2025] 127.0.0.1:54506 Closing
+[Thu Jun 26 00:56:08 2025] 127.0.0.1:56690 Accepted
+[Thu Jun 26 00:56:08 2025] 127.0.0.1:56690 [200]: POST /
+[Thu Jun 26 00:56:08 2025] 127.0.0.1:56690 Closing
+[Thu Jun 26 00:56:18 2025] 127.0.0.1:37528 Accepted
+[Thu Jun 26 00:56:18 2025] 127.0.0.1:37528 [200]: POST /
+[Thu Jun 26 00:56:18 2025] 127.0.0.1:37528 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35602 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35602 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35602 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35604 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35604 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35604 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35608 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35608 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35608 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35610 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35610 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35610 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35616 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35616 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35616 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35628 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35628 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35628 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35638 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35638 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35638 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35644 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35644 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35644 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35652 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35652 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35652 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35656 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35656 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35656 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35658 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35658 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35658 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35666 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35666 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35666 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35668 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35668 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35668 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35672 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35672 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35672 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35684 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35684 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35684 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35698 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35698 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35698 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35700 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35700 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35700 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35714 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35714 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35714 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35716 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35716 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35716 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35728 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35728 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35728 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35742 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35742 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35742 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35756 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35756 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35756 Closing
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35772 Accepted
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35772 [200]: POST /
+[Thu Jun 26 01:05:44 2025] 127.0.0.1:35772 Closing
+[Thu Jun 26 01:05:46 2025] 127.0.0.1:35786 Accepted
+[Thu Jun 26 01:05:46 2025] 127.0.0.1:35786 [200]: POST /
+[Thu Jun 26 01:05:46 2025] 127.0.0.1:35786 Closing
+[Thu Jun 26 01:05:56 2025] 127.0.0.1:36854 Accepted
+[Thu Jun 26 01:05:56 2025] 127.0.0.1:36854 [200]: POST /
+[Thu Jun 26 01:05:56 2025] 127.0.0.1:36854 Closing
+[Thu Jun 26 01:06:06 2025] 127.0.0.1:55658 Accepted
+[Thu Jun 26 01:06:06 2025] 127.0.0.1:55658 [200]: POST /
+[Thu Jun 26 01:06:06 2025] 127.0.0.1:55658 Closing
+[Thu Jun 26 01:06:16 2025] 127.0.0.1:38726 Accepted
+[Thu Jun 26 01:06:16 2025] 127.0.0.1:38726 [200]: POST /
+[Thu Jun 26 01:06:16 2025] 127.0.0.1:38726 Closing
+[Thu Jun 26 01:06:20 2025] 127.0.0.1:38738 Accepted
+[Thu Jun 26 01:06:20 2025] 127.0.0.1:38738 [200]: POST /
+[Thu Jun 26 01:06:20 2025] 127.0.0.1:38738 Closing
+[Thu Jun 26 01:06:26 2025] 127.0.0.1:51778 Accepted
+[Thu Jun 26 01:06:26 2025] 127.0.0.1:51778 [200]: POST /
+[Thu Jun 26 01:06:26 2025] 127.0.0.1:51778 Closing
+[Thu Jun 26 01:06:36 2025] 127.0.0.1:44992 Accepted
+[Thu Jun 26 01:06:36 2025] 127.0.0.1:44992 [200]: POST /
+[Thu Jun 26 01:06:36 2025] 127.0.0.1:44992 Closing
+[Thu Jun 26 01:06:46 2025] 127.0.0.1:47850 Accepted
+[Thu Jun 26 01:06:46 2025] 127.0.0.1:47850 [200]: POST /
+[Thu Jun 26 01:06:46 2025] 127.0.0.1:47850 Closing
+[Thu Jun 26 01:06:56 2025] 127.0.0.1:56282 Accepted
+[Thu Jun 26 01:06:56 2025] 127.0.0.1:56282 [200]: POST /
+[Thu Jun 26 01:06:56 2025] 127.0.0.1:56282 Closing
+[Thu Jun 26 01:07:04 2025] 127.0.0.1:33176 Accepted
+[Thu Jun 26 01:07:04 2025] 127.0.0.1:33176 [200]: POST /
+[Thu Jun 26 01:07:04 2025] 127.0.0.1:33176 Closing
+[Thu Jun 26 01:07:06 2025] 127.0.0.1:33178 Accepted
+[Thu Jun 26 01:07:06 2025] 127.0.0.1:33178 [200]: POST /
+[Thu Jun 26 01:07:06 2025] 127.0.0.1:33178 Closing
+[Thu Jun 26 01:07:16 2025] 127.0.0.1:46938 Accepted
+[Thu Jun 26 01:07:16 2025] 127.0.0.1:46938 [200]: POST /
+[Thu Jun 26 01:07:16 2025] 127.0.0.1:46938 Closing
+[Thu Jun 26 01:07:26 2025] 127.0.0.1:55844 Accepted
+[Thu Jun 26 01:07:26 2025] 127.0.0.1:55844 [200]: POST /
+[Thu Jun 26 01:07:26 2025] 127.0.0.1:55844 Closing
+[Thu Jun 26 01:07:36 2025] 127.0.0.1:42994 Accepted
+[Thu Jun 26 01:07:36 2025] 127.0.0.1:42994 [200]: POST /
+[Thu Jun 26 01:07:36 2025] 127.0.0.1:42994 Closing
+[Thu Jun 26 01:07:38 2025] 127.0.0.1:42998 Accepted
+[Thu Jun 26 01:07:38 2025] 127.0.0.1:42998 [200]: POST /
+[Thu Jun 26 01:07:38 2025] 127.0.0.1:42998 Closing
+[Thu Jun 26 01:07:46 2025] 127.0.0.1:34820 Accepted
+[Thu Jun 26 01:07:46 2025] 127.0.0.1:34820 [200]: POST /
+[Thu Jun 26 01:07:46 2025] 127.0.0.1:34820 Closing
